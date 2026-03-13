@@ -1,0 +1,2 @@
+spring.application.name=Student_Portal_Backend
+server.port=1234

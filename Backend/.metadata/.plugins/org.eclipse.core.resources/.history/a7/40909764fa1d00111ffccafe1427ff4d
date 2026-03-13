@@ -1,0 +1,9 @@
+package mits.Student_Portal_Backend;
+
+import jakarta.persistence.Entity;
+
+@Entity
+public class Student {
+
+	
+}
